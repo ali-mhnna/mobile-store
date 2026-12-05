@@ -1,0 +1,53 @@
+# ---------------------------------------------------------------------------
+# Secrets / environment — never commit these
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+.dev.vars
+
+# ---------------------------------------------------------------------------
+# Dependencies & build output
+# ---------------------------------------------------------------------------
+node_modules/
+vendor/
+.next/
+out/
+build/
+dist/
+backend/public/build/
+backend/public/hot
+backend/public/storage
+*.tsbuildinfo
+next-env.d.ts
+
+# ---------------------------------------------------------------------------
+# Local data & runtime artifacts
+# ---------------------------------------------------------------------------
+*.log
+backend/storage/logs/*
+!backend/storage/logs/.gitignore
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*.php
+backend/storage/framework/testing/*
+backend/storage/app/public/*
+!backend/storage/app/public/.gitignore
+backend/storage/app/private/*
+!backend/storage/app/private/.gitignore
+backend/.phpunit.result.cache
+backend/database/*.sqlite
+backend/database/*.sqlite-journal
+
+# ---------------------------------------------------------------------------
+# Editor / OS / tooling
+# ---------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.freebuff/
+.cloud-attachments/
